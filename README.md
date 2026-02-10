@@ -1,2 +1,2 @@
-# PGFULB
-PGFULB project code
+# PGF-ULB
+PGF-ULB project code
